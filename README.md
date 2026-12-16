@@ -2,7 +2,7 @@
 
 Submission for **Microscopy Hackathon 3, challenge 1.18 "Can we trust the atoms?"** It is built on the official starter, [DL4EM/michack3-trustworthy-atoms](https://github.com/DL4EM/michack3-trustworthy-atoms); the starter's own README is kept as `STARTER_README.md`.
 
-**Team:** *[team names]* · **Video:** *[link]* · **Two-page summary:** `AtomAudit_project_summary.pdf`
+**Team:** Atom Auditors · **Code:** https://github.com/Alif1831/AtomAudit · **Video:** *[link]* · **Two-page summary:** `AtomAudit_project_summary.pdf`
 
 ![Enhancement erases columns; the audit flags them](outputs/report/figures/fig5_failure_overlay.png)
 
