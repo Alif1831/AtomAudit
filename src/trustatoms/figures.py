@@ -148,7 +148,7 @@ def overlay(rep, exp_data, syn_data, path, exp_id=None, syn_id=None):
             a.set_title(f"{tag} | {m}: {tp} matched, {fp} extra, {len(ref) - tp} missed", fontsize=9)
             a.set_axis_off()
             if r == 0 and c == 0:
-                a.legend(loc="lower left", fontsize=7)
+                a.legend(loc="upper left", fontsize=7, framealpha=0.85)
         # enhancement-induced displacement field among matched columns
         a = ax[r, 2]
         a.imshow(s, cmap="gray", alpha=0.6)
