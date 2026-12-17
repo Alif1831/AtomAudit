@@ -179,3 +179,5 @@ The shipped `outputs/report/` was produced by the full run (Python 3.13, numpy 2
 ## Data and licences
 
 Wei benchmark: J. Wei, B. Blaiszik, D. Morgan, P. Voyles, Materials Data Facility, doi:10.18126/E73H-3W6N, CC BY 4.0; Wei et al., Microsc. Microanal. 29(2), 552–562 (2023). ParticleLocSeg: H. Eliasson, "Model Weights and Data", Zenodo (2024), doi:10.5281/zenodo.10887716, CC BY 4.0; Eliasson & Erni, npj Comput. Mater. (2024), doi:10.1038/s41524-024-01360-0. Data are downloaded, not redistributed. Starter code MIT (see `LICENSE`); our additions are released under the same licence.
+
+AI assistance. Code, analysis and write-up were developed with Claude (Anthropic) as an AI assistant, directed and reviewed by the team; all results are reproducible from the code in this repository.
